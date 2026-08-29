@@ -67,7 +67,7 @@ it survives softmax with per-channel scales holding the worst cell under 2%.
 
 ## Speculative decoding: the trade that refused to pay
 
-The marquee technique, implemented exactly (greedy variant): distilgpt2
+The marquee technique ([Leviathan et al. 2022, arXiv:2211.17192](https://arxiv.org/abs/2211.17192)), implemented exactly (greedy variant): distilgpt2
 proposes gamma tokens, GPT-2 audits them in one forward pass, both KV caches
 roll back past the first rejection. The test suite proves the output is
 token-identical to target-only greedy decoding, always.
