@@ -1,0 +1,20 @@
+name: parity vs HuggingFace
+
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install numpy regex transformers torch --extra-index-url https://download.pytorch.org/whl/cpu
+      - name: Fetch GPT-2 and distilgpt2 weights
+        run: sh data/get_weights.sh
+      - name: Parity suite (tokenizer, logits, KV cache vs HF)
+        run: python tests/test_parity.py
+      - name: Engine suite (sampling, speculative equivalence, INT8)
+        run: python tests/test_engine.py

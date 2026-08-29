@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 500" font-family="Menlo, Consolas, monospace">
+<rect width="1160" height="500" fill="#0a120d" rx="14"/>
+<text x="46" y="52" fill="#e2efe6" font-size="21" font-weight="bold">speculative decoding: the trade that refused to pay</text>
+<text x="46" y="74" fill="#6f8577" font-size="12.5" font-family="Georgia, serif" font-style="italic">distilgpt2 drafts, GPT-2 verifies: 73% of drafted tokens accepted, and it still loses to plain decoding at every lookahead depth</text>
+<line x1="110" y1="300" x2="1100" y2="300" stroke="#1d2b22" stroke-width="1"/>
+<text x="100" y="304" fill="#6f8577" font-size="10.5" text-anchor="end">5</text>
+<line x1="110" y1="210" x2="1100" y2="210" stroke="#1d2b22" stroke-width="1"/>
+<text x="100" y="214" fill="#6f8577" font-size="10.5" text-anchor="end">10</text>
+<line x1="110" y1="120" x2="1100" y2="120" stroke="#1d2b22" stroke-width="1"/>
+<text x="100" y="124" fill="#6f8577" font-size="10.5" text-anchor="end">15</text>
+<line x1="187" y1="390" x2="187" y2="249" stroke="#4ade80" stroke-width="26" stroke-linecap="round" opacity="0.9"/>
+<text x="187" y="227" fill="#4ade80" font-size="11" text-anchor="middle">7.9</text>
+<path d="M227,168 l7,7 l-7,7 l-7,-7 z" fill="#38bdf8"/>
+<text x="227" y="161" fill="#38bdf8" font-size="10.5" text-anchor="middle">12.0</text>
+<text x="209" y="414" fill="#e2efe6" font-size="12.5" text-anchor="middle">&#947;=1</text>
+<line x1="385" y1="390" x2="385" y2="223" stroke="#4ade80" stroke-width="26" stroke-linecap="round" opacity="0.9"/>
+<text x="385" y="201" fill="#4ade80" font-size="11" text-anchor="middle">9.3</text>
+<path d="M425,159 l7,7 l-7,7 l-7,-7 z" fill="#38bdf8"/>
+<text x="425" y="152" fill="#38bdf8" font-size="10.5" text-anchor="middle">12.4</text>
+<text x="407" y="414" fill="#e2efe6" font-size="12.5" text-anchor="middle">&#947;=2</text>
+<line x1="583" y1="390" x2="583" y2="227" stroke="#4ade80" stroke-width="26" stroke-linecap="round" opacity="0.9"/>
+<text x="583" y="205" fill="#4ade80" font-size="11" text-anchor="middle">9.0</text>
+<path d="M623,181 l7,7 l-7,7 l-7,-7 z" fill="#38bdf8"/>
+<text x="623" y="174" fill="#38bdf8" font-size="10.5" text-anchor="middle">11.2</text>
+<text x="605" y="414" fill="#e2efe6" font-size="12.5" text-anchor="middle">&#947;=3</text>
+<line x1="781" y1="390" x2="781" y2="243" stroke="#4ade80" stroke-width="26" stroke-linecap="round" opacity="0.9"/>
+<text x="781" y="221" fill="#4ade80" font-size="11" text-anchor="middle">8.2</text>
+<path d="M821,176 l7,7 l-7,7 l-7,-7 z" fill="#38bdf8"/>
+<text x="821" y="169" fill="#38bdf8" font-size="10.5" text-anchor="middle">11.5</text>
+<text x="803" y="414" fill="#e2efe6" font-size="12.5" text-anchor="middle">&#947;=4</text>
+<line x1="979" y1="390" x2="979" y2="224" stroke="#4ade80" stroke-width="26" stroke-linecap="round" opacity="0.9"/>
+<text x="979" y="202" fill="#4ade80" font-size="11" text-anchor="middle">9.2</text>
+<path d="M1019,195 l7,7 l-7,7 l-7,-7 z" fill="#38bdf8"/>
+<text x="1019" y="188" fill="#38bdf8" font-size="10.5" text-anchor="middle">10.5</text>
+<text x="1001" y="414" fill="#e2efe6" font-size="12.5" text-anchor="middle">&#947;=6</text>
+<line x1="110" y1="199" x2="1100" y2="199" stroke="#fbbf24" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="114" y="219" fill="#fbbf24" font-size="11.5">plain greedy: 10.63 tok/s · the bar to beat</text>
+<text x="110" y="440" fill="#6f8577" font-size="11"><tspan fill="#4ade80">&#9646;</tspan> measured · <tspan fill="#38bdf8">&#9670;</tspan> cost model: tokens-per-block / (&#947; &#183; 58ms draft + 94ms verify)</text>
+<text x="110" y="462" fill="#6f8577" font-size="10.5" font-family="Georgia, serif" font-style="italic">the draft costs 53% of a target step (it kept GPT-2&#8217;s full-width head), so the arithmetic never clears 1.0x; on a GPU the verify is parallel and drafts are 10-100x smaller, and the same math flips</text>
+</svg>

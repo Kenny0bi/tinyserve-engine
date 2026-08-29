@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 470" font-family="Menlo, Consolas, monospace">
+<rect width="1160" height="470" fill="#0a120d" rx="14"/>
+<text x="46" y="52" fill="#e2efe6" font-size="21" font-weight="bold">anatomy of one decode step, before and after</text>
+<text x="46" y="74" fill="#6f8577" font-size="12.5" font-family="Georgia, serif" font-style="italic">the same token, generated twice: profiling found 81% of the step inside one careless matmul</text>
+<text x="136" y="176" fill="#e2efe6" font-size="14" text-anchor="end">before</text>
+<text x="136" y="194" fill="#6f8577" font-size="11" text-anchor="end">545 ms</text>
+<rect x="150.0" y="150" width="694.3" height="40" fill="#f87171" rx="3"/>
+<text x="497.2" y="175" fill="#0a120d" font-size="11.5" text-anchor="middle" font-weight="bold">head @ wte.T (non-contiguous, re-transposed every step) · 440ms</text>
+<rect x="846.3" y="150" width="138.9" height="40" fill="#166534" rx="3"/>
+<text x="915.7" y="175" fill="#e2efe6" font-size="11.5" text-anchor="middle" font-weight="bold">other GEMMs</text>
+<rect x="987.2" y="150" width="26.8" height="40" fill="#1d2b22" rx="3"/>
+<text x="136" y="306" fill="#e2efe6" font-size="14" text-anchor="end">after</text>
+<text x="136" y="324" fill="#6f8577" font-size="11" text-anchor="end">123 ms</text>
+<rect x="150.0" y="280" width="43.1" height="40" fill="#4ade80" rx="3"/>
+<text x="171.6" y="305" fill="#0a120d" font-size="11.5" text-anchor="middle" font-weight="bold">QKV</text>
+<rect x="195.1" y="280" width="7.6" height="40" fill="#4ade80" rx="3"/>
+<rect x="204.8" y="280" width="55.8" height="40" fill="#4ade80" rx="3"/>
+<text x="232.7" y="305" fill="#0a120d" font-size="11.5" text-anchor="middle" font-weight="bold">MLP fc</text>
+<rect x="262.5" y="280" width="54.4" height="40" fill="#4ade80" rx="3"/>
+<rect x="318.9" y="280" width="32.6" height="40" fill="#fbbf24" rx="3"/>
+<rect x="150" y="338" width="11" height="11" rx="2" fill="#4ade80"/>
+<text x="166" y="348" fill="#e2efe6" font-size="11">QKV 27ms</text>
+<rect x="245.6" y="338" width="11" height="11" rx="2" fill="#4ade80"/>
+<text x="261.6" y="348" fill="#e2efe6" font-size="11">attn proj 5ms</text>
+<rect x="377.20000000000005" y="338" width="11" height="11" rx="2" fill="#4ade80"/>
+<text x="393.20000000000005" y="348" fill="#e2efe6" font-size="11">MLP fc 35ms</text>
+<rect x="494.40000000000003" y="338" width="11" height="11" rx="2" fill="#4ade80"/>
+<text x="510.40000000000003" y="348" fill="#e2efe6" font-size="11">MLP proj 34ms</text>
+<rect x="626.0" y="338" width="11" height="11" rx="2" fill="#fbbf24"/>
+<text x="642.0" y="348" fill="#e2efe6" font-size="11">attention + head + rest 21ms</text>
+<text x="150" y="120" fill="#4ade80" font-size="13">fix: materialize the transposed head once, run every matmul as one 2D GEMM &#8594; 4.4x faster steps</text>
+<text x="150" y="438" fill="#6f8577" font-size="10.5" font-family="Georgia, serif" font-style="italic">after the fix the step is honest compute: the four GEMM families are 83% of the time, exactly where a transformer should spend it</text>
+</svg>

@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tinyserve-engine"
+version = "0.1.0"
+description = "An LLM inference engine from scratch in NumPy: real GPT-2 weights, KV cache, INT8, speculative decoding, verified token-for-token against HuggingFace"
+authors = [{ name = "Kenny Obidele" }]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy", "regex"]
+
+[tool.setuptools]
+packages = ["tinyserve"]

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+data/*.safetensors
+data/vocab.json
+data/merges.txt
+data/eval_text.txt
+assets/*.png
+media/
+.DS_Store
+nohup.out

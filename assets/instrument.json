@@ -1,0 +1,294 @@
+{
+ "target_step_ms": 109.57425518427044,
+ "draft_step_ms": 57.831388246268034,
+ "cost_ratio": 0.5277826269410939,
+ "ctx_sweep": {
+  "32": 9.78,
+  "128": 8.72,
+  "256": 8.69,
+  "512": 8.25,
+  "990": 12.71
+ },
+ "step_breakdown_ms": {
+  "attn": 27.33068224042654,
+  "proj": 4.8368065152317286,
+  "fc": 35.35072887316346,
+  "mlp_proj": 34.4624234829098,
+  "attention+other": 20.647058729082346
+ },
+ "step_total_ms": 122.62769984081388,
+ "quant_errs": [
+  {
+   "layer": 0,
+   "matmul": "attn",
+   "rel_err": 0.010183054022490978
+  },
+  {
+   "layer": 0,
+   "matmul": "proj",
+   "rel_err": 0.010512243025004864
+  },
+  {
+   "layer": 0,
+   "matmul": "fc",
+   "rel_err": 0.010378348641097546
+  },
+  {
+   "layer": 0,
+   "matmul": "mlp_proj",
+   "rel_err": 0.015043364837765694
+  },
+  {
+   "layer": 1,
+   "matmul": "attn",
+   "rel_err": 0.009611762128770351
+  },
+  {
+   "layer": 1,
+   "matmul": "proj",
+   "rel_err": 0.010366720147430897
+  },
+  {
+   "layer": 1,
+   "matmul": "fc",
+   "rel_err": 0.00904326792806387
+  },
+  {
+   "layer": 1,
+   "matmul": "mlp_proj",
+   "rel_err": 0.013519681990146637
+  },
+  {
+   "layer": 2,
+   "matmul": "attn",
+   "rel_err": 0.009764294140040874
+  },
+  {
+   "layer": 2,
+   "matmul": "proj",
+   "rel_err": 0.01042462419718504
+  },
+  {
+   "layer": 2,
+   "matmul": "fc",
+   "rel_err": 0.008800693787634373
+  },
+  {
+   "layer": 2,
+   "matmul": "mlp_proj",
+   "rel_err": 0.013939792290329933
+  },
+  {
+   "layer": 3,
+   "matmul": "attn",
+   "rel_err": 0.009570418857038021
+  },
+  {
+   "layer": 3,
+   "matmul": "proj",
+   "rel_err": 0.009844335727393627
+  },
+  {
+   "layer": 3,
+   "matmul": "fc",
+   "rel_err": 0.008446772582828999
+  },
+  {
+   "layer": 3,
+   "matmul": "mlp_proj",
+   "rel_err": 0.013547668233513832
+  },
+  {
+   "layer": 4,
+   "matmul": "attn",
+   "rel_err": 0.009588821791112423
+  },
+  {
+   "layer": 4,
+   "matmul": "proj",
+   "rel_err": 0.009779151529073715
+  },
+  {
+   "layer": 4,
+   "matmul": "fc",
+   "rel_err": 0.008547290228307247
+  },
+  {
+   "layer": 4,
+   "matmul": "mlp_proj",
+   "rel_err": 0.012380620464682579
+  },
+  {
+   "layer": 5,
+   "matmul": "attn",
+   "rel_err": 0.008929149247705936
+  },
+  {
+   "layer": 5,
+   "matmul": "proj",
+   "rel_err": 0.00927166361361742
+  },
+  {
+   "layer": 5,
+   "matmul": "fc",
+   "rel_err": 0.008431541733443737
+  },
+  {
+   "layer": 5,
+   "matmul": "mlp_proj",
+   "rel_err": 0.012338022701442242
+  },
+  {
+   "layer": 6,
+   "matmul": "attn",
+   "rel_err": 0.009066926315426826
+  },
+  {
+   "layer": 6,
+   "matmul": "proj",
+   "rel_err": 0.009286998771131039
+  },
+  {
+   "layer": 6,
+   "matmul": "fc",
+   "rel_err": 0.008420917205512524
+  },
+  {
+   "layer": 6,
+   "matmul": "mlp_proj",
+   "rel_err": 0.012213134206831455
+  },
+  {
+   "layer": 7,
+   "matmul": "attn",
+   "rel_err": 0.008963820524513721
+  },
+  {
+   "layer": 7,
+   "matmul": "proj",
+   "rel_err": 0.009404381737112999
+  },
+  {
+   "layer": 7,
+   "matmul": "fc",
+   "rel_err": 0.008357074111700058
+  },
+  {
+   "layer": 7,
+   "matmul": "mlp_proj",
+   "rel_err": 0.011955216526985168
+  },
+  {
+   "layer": 8,
+   "matmul": "attn",
+   "rel_err": 0.0089107109233737
+  },
+  {
+   "layer": 8,
+   "matmul": "proj",
+   "rel_err": 0.00889523047953844
+  },
+  {
+   "layer": 8,
+   "matmul": "fc",
+   "rel_err": 0.00841450598090887
+  },
+  {
+   "layer": 8,
+   "matmul": "mlp_proj",
+   "rel_err": 0.012247776612639427
+  },
+  {
+   "layer": 9,
+   "matmul": "attn",
+   "rel_err": 0.008959125727415085
+  },
+  {
+   "layer": 9,
+   "matmul": "proj",
+   "rel_err": 0.008933034725487232
+  },
+  {
+   "layer": 9,
+   "matmul": "fc",
+   "rel_err": 0.00845329836010933
+  },
+  {
+   "layer": 9,
+   "matmul": "mlp_proj",
+   "rel_err": 0.0122482068836689
+  },
+  {
+   "layer": 10,
+   "matmul": "attn",
+   "rel_err": 0.009060950018465519
+  },
+  {
+   "layer": 10,
+   "matmul": "proj",
+   "rel_err": 0.009078705683350563
+  },
+  {
+   "layer": 10,
+   "matmul": "fc",
+   "rel_err": 0.008585220202803612
+  },
+  {
+   "layer": 10,
+   "matmul": "mlp_proj",
+   "rel_err": 0.01319817453622818
+  },
+  {
+   "layer": 11,
+   "matmul": "attn",
+   "rel_err": 0.009551511146128178
+  },
+  {
+   "layer": 11,
+   "matmul": "proj",
+   "rel_err": 0.009610552340745926
+  },
+  {
+   "layer": 11,
+   "matmul": "fc",
+   "rel_err": 0.008708980865776539
+  },
+  {
+   "layer": 11,
+   "matmul": "mlp_proj",
+   "rel_err": 0.01605105586349964
+  }
+ ],
+ "ctx_trials": {
+  "32": [
+   9.61,
+   14.02,
+   13.22,
+   10.71
+  ],
+  "128": [
+   8.74,
+   8.63,
+   8.31,
+   7.47
+  ],
+  "256": [
+   12.55,
+   8.57,
+   8.13,
+   8.45
+  ],
+  "512": [
+   8.1,
+   8.06,
+   6.03,
+   8.25
+  ],
+  "980": [
+   8.35,
+   4.67,
+   8.24,
+   7.75
+  ]
+ }
+}

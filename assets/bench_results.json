@@ -1,0 +1,10 @@
+{
+  "hf_decode_tok_s": 21.82,
+  "mine_fp32_decode_tok_s": 11.36,
+  "mine_prefill_tok_s": 108.01,
+  "mine_int8_decode_tok_s": 10.44,
+  "mine_spec_decode_tok_s": 9.28,
+  "spec_accept_rate": 0.734,
+  "ppl_fp32": 57.009,
+  "ppl_int8": 56.95
+}
